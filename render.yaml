@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: ai-compression-report-engine-assessment-signal-report-mvp-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    plan: free
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FRONTEND_URL
+        value: https://ai-compression-report-engine-assessment-signal-report-mvp-web.onrender.com
+
+  - type: web
+    name: ai-compression-report-engine-assessment-signal-report-mvp-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://ai-compression-report-engine-assessment-signal-report-mvp-api.onrender.com/api
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

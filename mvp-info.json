@@ -1,0 +1,19 @@
+{
+  "name": "AI Compression Report Engine — Assessment & Signal Report MVP",
+  "slug": "ai-compression-report-engine-assessment-signal-report-mvp",
+  "created_at": "2026-05-22T05:18:33.267Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://ai-compression-report-engine-assessment-signal-report-mvp-web.onrender.com",
+    "backend_prod": "https://ai-compression-report-engine-assessment-signal-report-mvp-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
